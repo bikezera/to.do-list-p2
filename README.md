@@ -1,6 +1,6 @@
 # Projeto To-Do List P2
 
-Aluno: Lucas de Souza Meirinhos
+Aluno: Kaua Vinagre Cardoso
 
 ## Questão 3
 
